@@ -69,7 +69,7 @@ android {
                 signingConfig = signingConfigs.getByName("release")
             }
             defaultConfig {
-                minSdk = 33
+                minSdk = 31
             }
         }
         debug {
@@ -78,7 +78,7 @@ android {
             }
             versionNameSuffix = "-debug"
             defaultConfig {
-                minSdk = 33
+                minSdk = 31
             }
         }
     }
